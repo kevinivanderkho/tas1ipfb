@@ -1,9 +1,9 @@
 # Sistem Manajemen Toko Retail 
 
 ## Anggota Tim dan Pembagian Tugas
-- (Nama) : Manajemen Produk
-- (Nama) : Pemrosesan Transaksi
-- (Nama) : Laporan & Analitik
+- (REVA AZARINE GRYSELDA) : Manajemen Produk
+- (KEVIN IVANDER KHO) : Pemrosesan Transaksi
+- ( AARON EAGAN & SABRINA ACINTHIA) : Laporan & Analitik
 
 ## Cara Menjalankan
 1. Buka project di Eclipse (File > Import > Existing Projects into Workspace).
